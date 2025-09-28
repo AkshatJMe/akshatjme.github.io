@@ -3,26 +3,26 @@
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   
   <url>
-    <loc>http://localhost:1313/blog/</loc>
+    <loc>https://akshatjme.github.io/blog/</loc>
     <lastmod>2024-01-08T00:00:00+05:30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   
   <url>
-    <loc>http://localhost:1313/contact/</loc>
+    <loc>https://akshatjme.github.io/contact/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   
   <url>
-    <loc>http://localhost:1313/newsletter/</loc>
+    <loc>https://akshatjme.github.io/newsletter/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   
   <url>
-    <loc>http://localhost:1313/search/</loc>
+    <loc>https://akshatjme.github.io/search/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>

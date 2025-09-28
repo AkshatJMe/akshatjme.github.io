@@ -2,52 +2,52 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Tags on Akshat Blogs</title>
-    <link>http://localhost:1313/tags/</link>
+    <link>https://akshatjme.github.io/tags/</link>
     <description>Recent content in Tags on Akshat Blogs</description>
     <generator>Hugo</generator>
     <language>en-us</language>
     <lastBuildDate>Thu, 02 Mar 2023 00:00:00 +0530</lastBuildDate>
-    <atom:link href="http://localhost:1313/tags/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="https://akshatjme.github.io/tags/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Architecture</title>
-      <link>http://localhost:1313/tags/architecture/</link>
+      <link>https://akshatjme.github.io/tags/architecture/</link>
       <pubDate>Thu, 02 Mar 2023 00:00:00 +0530</pubDate>
-      <guid>http://localhost:1313/tags/architecture/</guid>
+      <guid>https://akshatjme.github.io/tags/architecture/</guid>
       <description></description>
     </item>
     <item>
       <title>System Design</title>
-      <link>http://localhost:1313/tags/system-design/</link>
+      <link>https://akshatjme.github.io/tags/system-design/</link>
       <pubDate>Thu, 02 Mar 2023 00:00:00 +0530</pubDate>
-      <guid>http://localhost:1313/tags/system-design/</guid>
+      <guid>https://akshatjme.github.io/tags/system-design/</guid>
       <description></description>
     </item>
     <item>
       <title>Web Sockets</title>
-      <link>http://localhost:1313/tags/web-sockets/</link>
+      <link>https://akshatjme.github.io/tags/web-sockets/</link>
       <pubDate>Mon, 15 Aug 2022 00:00:00 +0530</pubDate>
-      <guid>http://localhost:1313/tags/web-sockets/</guid>
+      <guid>https://akshatjme.github.io/tags/web-sockets/</guid>
       <description></description>
     </item>
     <item>
       <title>Load Balancers</title>
-      <link>http://localhost:1313/tags/load-balancers/</link>
+      <link>https://akshatjme.github.io/tags/load-balancers/</link>
       <pubDate>Fri, 22 Apr 2022 00:00:00 +0530</pubDate>
-      <guid>http://localhost:1313/tags/load-balancers/</guid>
+      <guid>https://akshatjme.github.io/tags/load-balancers/</guid>
       <description></description>
     </item>
     <item>
       <title>Proxies</title>
-      <link>http://localhost:1313/tags/proxies/</link>
+      <link>https://akshatjme.github.io/tags/proxies/</link>
       <pubDate>Fri, 22 Apr 2022 00:00:00 +0530</pubDate>
-      <guid>http://localhost:1313/tags/proxies/</guid>
+      <guid>https://akshatjme.github.io/tags/proxies/</guid>
       <description></description>
     </item>
     <item>
       <title>Caching</title>
-      <link>http://localhost:1313/tags/caching/</link>
+      <link>https://akshatjme.github.io/tags/caching/</link>
       <pubDate>Thu, 03 Mar 2022 22:20:17 +0530</pubDate>
-      <guid>http://localhost:1313/tags/caching/</guid>
+      <guid>https://akshatjme.github.io/tags/caching/</guid>
       <description></description>
     </item>
   </channel>
